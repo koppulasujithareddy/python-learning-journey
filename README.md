@@ -64,7 +64,7 @@ I practice Python daily, solve coding exercises, and upload my progress to GitHu
 * upper()
 * lower() 
 * capitalize() 
-* title()
+* title() 
 * swapcase()
 * replace()
 * split()
